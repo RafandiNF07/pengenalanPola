@@ -1,0 +1,10 @@
+# data rekaman dan dump intermediate
+record/
+hasil/tahapan/
+hasil/segments/
+*.wav
+__pycache__/
+.venv/
+*.lock
+.~lock*
+referensi/*.pdf

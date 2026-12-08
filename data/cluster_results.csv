@@ -1,0 +1,105 @@
+chord,file,rec_id,cluster,prediksi,benar
+a,5 Okt 00.46​.wav,a_5_Okt_00.46,0,a,True
+a,5 Okt 00.50​(2).wav,a_5_Okt_00.50_2,0,a,True
+a,5 Okt 00.50​(3).wav,a_5_Okt_00.50_3,0,a,True
+a,5 Okt 00.50​(4).wav,a_5_Okt_00.50_4,0,a,True
+a,5 Okt 00.50​(5).wav,a_5_Okt_00.50_5,0,a,True
+a,5 Okt 00.50​.wav,a_5_Okt_00.50,0,a,True
+a,5 Okt 00.51​(2).wav,a_5_Okt_00.51_2,0,a,True
+a,5 Okt 00.51​(3).wav,a_5_Okt_00.51_3,0,a,True
+a,5 Okt 00.51​(4).wav,a_5_Okt_00.51_4,0,a,True
+a,5 Okt 00.51​.wav,a_5_Okt_00.51,0,a,True
+a,5 Okt 00.53​(2).wav,a_5_Okt_00.53_2,0,a,True
+a,5 Okt 00.53​(3).wav,a_5_Okt_00.53_3,0,a,True
+a,5 Okt 00.53​(4).wav,a_5_Okt_00.53_4,0,a,True
+a,5 Okt 00.53​(5).wav,a_5_Okt_00.53_5,0,a,True
+a,5 Okt 00.53​.wav,a_5_Okt_00.53,0,a,True
+a,5 Okt 00.54​.wav,a_5_Okt_00.54,0,a,True
+a,a.wav,a_a,0,a,True
+am,5 Okt 00.56​(2).wav,am_5_Okt_00.56_2,5,am,True
+am,5 Okt 00.56​(3).wav,am_5_Okt_00.56_3,5,am,True
+am,5 Okt 00.56​(4).wav,am_5_Okt_00.56_4,5,am,True
+am,5 Okt 00.56​.wav,am_5_Okt_00.56,5,am,True
+am,5 Okt 00.57​(2).wav,am_5_Okt_00.57_2,5,am,True
+am,5 Okt 00.57​(3).wav,am_5_Okt_00.57_3,5,am,True
+am,5 Okt 00.57​(4).wav,am_5_Okt_00.57_4,5,am,True
+am,5 Okt 00.57​(5).wav,am_5_Okt_00.57_5,5,am,True
+am,5 Okt 00.57​.wav,am_5_Okt_00.57,5,am,True
+am,5 Okt 00.58​(2).wav,am_5_Okt_00.58_2,5,am,True
+am,5 Okt 00.58​(3).wav,am_5_Okt_00.58_3,5,am,True
+am,5 Okt 00.58​.wav,am_5_Okt_00.58,5,am,True
+am,5 Okt 01.00​(2).wav,am_5_Okt_01.00_2,5,am,True
+am,5 Okt 01.00​(3).wav,am_5_Okt_01.00_3,5,am,True
+am,5 Okt 01.00​.wav,am_5_Okt_01.00,5,am,True
+am,5 Okt 01.01​(2).wav,am_5_Okt_01.01_2,5,am,True
+am,5 Okt 01.01​.wav,am_5_Okt_01.01,5,am,True
+am,am.wav,am_am,5,am,True
+d,5 Okt 00.11​.wav,d_5_Okt_00.11,4,d,True
+d,5 Okt 00.12​(2).wav,d_5_Okt_00.12_2,2,dm,False
+d,5 Okt 00.12​.wav,d_5_Okt_00.12,4,d,True
+d,5 Okt 00.16​(2).wav,d_5_Okt_00.16_2,4,d,True
+d,5 Okt 00.16​(3).wav,d_5_Okt_00.16_3,4,d,True
+d,5 Okt 00.16​.wav,d_5_Okt_00.16,4,d,True
+d,5 Okt 00.17​(2).wav,d_5_Okt_00.17_2,4,d,True
+d,5 Okt 00.17​.wav,d_5_Okt_00.17,4,d,True
+d,5 Okt 00.30​(2).wav,d_5_Okt_00.30_2,4,d,True
+d,5 Okt 00.30​.wav,d_5_Okt_00.30,4,d,True
+d,5 Okt 00.31​(2).wav,d_5_Okt_00.31_2,4,d,True
+d,5 Okt 00.31​(3).wav,d_5_Okt_00.31_3,4,d,True
+d,5 Okt 00.31​.wav,d_5_Okt_00.31,4,d,True
+d,5 Okt 00.32​(2).wav,d_5_Okt_00.32_2,4,d,True
+d,5 Okt 00.32​(3).wav,d_5_Okt_00.32_3,4,d,True
+d,5 Okt 00.32​.wav,d_5_Okt_00.32,4,d,True
+d,d.wav,d_d,4,d,True
+dm,4 Okt 23.57​(2).wav,dm_4_Okt_23.57_2,2,dm,True
+dm,4 Okt 23.57​(3).wav,dm_4_Okt_23.57_3,2,dm,True
+dm,4 Okt 23.57​.wav,dm_4_Okt_23.57,2,dm,True
+dm,4 Okt 23.58​(2).wav,dm_4_Okt_23.58_2,2,dm,True
+dm,4 Okt 23.58​(3).wav,dm_4_Okt_23.58_3,2,dm,True
+dm,4 Okt 23.58​.wav,dm_4_Okt_23.58,2,dm,True
+dm,5 Okt 00.04​.wav,dm_5_Okt_00.04,2,dm,True
+dm,5 Okt 00.04​9.wav,dm_5_Okt_00.04_9,2,dm,True
+dm,5 Okt 00.07​12.wav,dm_5_Okt_00.07_12,2,dm,True
+dm,5 Okt 00.07​13.wav,dm_5_Okt_00.07_13,2,dm,True
+dm,5 Okt 00.07​14.wav,dm_5_Okt_00.07_14,2,dm,True
+dm,5 Okt 00.08​.wav,dm_5_Okt_00.08,2,dm,True
+dm,5 Okt 00.09​.wav,dm_5_Okt_00.09,2,dm,True
+dm,5 Okt 00.10​(2).wav,dm_5_Okt_00.10_2,2,dm,True
+dm,5 Okt 00.10​.wav,dm_5_Okt_00.10,2,dm,True
+dm,dm.wav,dm_dm,2,dm,True
+dm,dm10.wav,dm_dm10,2,dm,True
+dm,dm11.wav,dm_dm11,2,dm,True
+e,5 Okt 00.37​(2).wav,e_5_Okt_00.37_2,3,e,True
+e,5 Okt 00.37​(3).wav,e_5_Okt_00.37_3,3,e,True
+e,5 Okt 00.37​.wav,e_5_Okt_00.37,3,e,True
+e,5 Okt 00.38​.wav,e_5_Okt_00.38,3,e,True
+e,5 Okt 00.39​(2).wav,e_5_Okt_00.39_2,3,e,True
+e,5 Okt 00.39​(3).wav,e_5_Okt_00.39_3,3,e,True
+e,5 Okt 00.39​(4).wav,e_5_Okt_00.39_4,3,e,True
+e,5 Okt 00.39​(5).wav,e_5_Okt_00.39_5,3,e,True
+e,5 Okt 00.39​(6).wav,e_5_Okt_00.39_6,3,e,True
+e,5 Okt 00.39​.wav,e_5_Okt_00.39,3,e,True
+e,5 Okt 00.43​(2).wav,e_5_Okt_00.43_2,3,e,True
+e,5 Okt 00.43​(3).wav,e_5_Okt_00.43_3,3,e,True
+e,5 Okt 00.43​.wav,e_5_Okt_00.43,3,e,True
+e,5 Okt 00.44​(2).wav,e_5_Okt_00.44_2,3,e,True
+e,5 Okt 00.44​(3).wav,e_5_Okt_00.44_3,3,e,True
+e,5 Okt 00.44​.wav,e_5_Okt_00.44,3,e,True
+e,e.wav,e_e,3,e,True
+em,em 1.wav,em_em_1,1,em,True
+em,em10.wav,em_em10,1,em,True
+em,em11.wav,em_em11,1,em,True
+em,em12.wav,em_em12,1,em,True
+em,em13.wav,em_em13,1,em,True
+em,em14.wav,em_em14,1,em,True
+em,em15.wav,em_em15,1,em,True
+em,em16.wav,em_em16,1,em,True
+em,em17.wav,em_em17,1,em,True
+em,em2.wav,em_em2,1,em,True
+em,em3.wav,em_em3,1,em,True
+em,em4.wav,em_em4,1,em,True
+em,em5.wav,em_em5,1,em,True
+em,em6.wav,em_em6,1,em,True
+em,em7.wav,em_em7,1,em,True
+em,em8.wav,em_em8,1,em,True
+em,em9.wav,em_em9,1,em,True
